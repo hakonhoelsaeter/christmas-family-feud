@@ -54,17 +54,49 @@ Good to know:
 - `/host` – pick a game and run it on the big screen (Space / → advances)
 - `/play` – players join here
 
-## Rules
+## How to play
 
-- Each question starts with a normal round: every player gets exactly **one** answer (within the time limit). Wrong answers, and answers already on the board, still use up your answer.
-- Nobody learns whether they were right until the round ends – the board, scores and the phone stay quiet until then. Several players can take the same answer in the same round.
-- When the round ends, the answers that were taken are revealed and points handed out. If any answers are left, a bonus round ("Bonusrunde", ×2 points) follows with the remaining answers, and if answers are still left, a final "Bonus-bonusrunde" (×4).
-- The question ends when the board is cleared or after the last bonus round. Then the rest of the board is revealed and the leaderboard shown.
-- Guesses are matched forgivingly: case, punctuation, filler words (en/ei/et…), common Norwegian endings (hunden/hunder → hund) and small typos are ignored. Add synonyms under "Godta også".
+Feud! is played in teams (or alone) on phones, with a big screen that everyone watches. The goal is to guess the **most popular answers** from a survey – not the right answer, but what most people said. More popular answers are worth more points.
 
-## Bonus round: "Hvem sin bart?"
+### A game, step by step
 
-After the last question comes a Kahoot-style round with one picture per file in `mustaches/`. Players pick who the mustache belongs to from four names on their phones (20 seconds each); each right answer gives 50 points. The order, the full name shown for each picture and its three wrong names are set in `data/mustaches.json` (`picture` is the file name before "bart"/"vanlig"). The right answer's place among the four buttons is shuffled every game. Pictures not listed there come last, named after the file (`Magnus Ouren bart.png` → Magnus Ouren) with made-up Norwegian names as wrong options. If there's a `<Name> vanlig.jpg` next to the mustache, that photo is shown when the answer is revealed. Add or remove pictures in the folder to change the round; with no pictures it's skipped. The host can also skip it from its intro screen.
+1. **Join.** The host opens a game on the big screen. Each team scans the QR code (or goes to the address shown and types the PIN) and picks a team name. Names pop up on the big screen as teams join.
+2. **Questions.** The host starts the game, and the first survey question appears, for example *"Hva spiser du på julaften?"*, above a board of hidden answers (up to 8). The most popular answer is tile 1.
+3. **Answer.** Each team types **one** answer on its phone before the time runs out. That's it – one try per round, so choose carefully.
+4. **Reveal.** When everyone has answered (or the time is up), the board flips the answers that were found, each with its own little animation, and the big screen shows what every team answered, coloured green (right), red (wrong), orange (already taken) or grey (no answer).
+5. **Bonus rounds.** If answers are still hidden, the same question continues with a **Bonusrunde** for the remaining answers – worth **double points**. If answers are *still* left after that, a **Bonus-bonusrunde** follows at **four times the points**. Then the rest of the board is revealed.
+6. **Scoreboard.** After each question the scoreboard shows everyone's points for that question, then reorders to show the new standings.
+7. **Hvem sin bart?** After the last question comes a bonus round: close-ups of mustaches belonging to people you know. Pick who it belongs to.
+8. **The winner** is revealed on the big screen with a drumroll, fireworks and a lot of noise.
+
+### Points
+
+- A right answer gives the points shown on its tile: the share of survey respondents who gave that answer, in percent. If 46% said *Ribbe*, Ribbe is worth 46 points.
+- In a **Bonusrunde** the points are doubled (×2), in a **Bonus-bonusrunde** quadrupled (×4). *Ribbe* found in the Bonus-bonusrunde is worth 184 points – so the less popular answers left on the board can still be worth a lot.
+- Several teams can find the same answer in the same round, and they all get the points.
+- Answers already on the board from an earlier round give **no points** – find one of the hidden ones. Wrong answers give nothing, but there's no penalty either.
+- Nobody finds out whether they were right until the round is over: the phone only shows what you answered, and the scores don't move until the reveal.
+- **Hvem sin bart?** gives 50 points for each right name.
+
+### Typing answers
+
+You don't have to spell perfectly. Answers are matched forgivingly: upper/lower case, punctuation, small typos, filler words (*en, ei, et, min* …) and common Norwegian endings (*hunden, hunder → hund*) are ignored, and many answers accept other wordings too – *"pinnekjøt"*, *"polar express"* or *"brun"* all count. Each answer has a list of accepted alternatives ("Godta også" in `/admin`).
+
+### Hvem sin bart?
+
+Each picture shows just a mustache. On their phones, teams choose between four to six names (coloured buttons, Kahoot style) within 20 seconds. When the time is up the real owner is revealed with a full photo, together with who guessed what. The pictures are in `mustaches/` (`<Name> bart.png` for the question, `<Name> vanlig.jpg` for the reveal photo). The order, the full name shown for each picture and its wrong names (up to five) are set in `data/mustaches.json`, where `picture` is the file name before "bart"/"vanlig". The right answer's place among the buttons is shuffled every game. Pictures that aren't listed there come last, named after the file, with made-up Norwegian names as wrong options. With no pictures, the round is skipped.
+
+### For the host
+
+The host runs everything from the big screen with the button in the bottom right corner (or the keyboard):
+
+| Key | Does |
+|---|---|
+| Space, → or Enter | Next step: start, end the round early, next bonus round, scoreboard, next question … |
+| S | Skip: drop the remaining bonus rounds and reveal the board, or skip the mustache round from its intro |
+| M | Sound on/off (the 🎵 button turns just the music on/off) |
+
+Click a team name in the lobby to remove it. Teams that join in the middle of a round can answer from the next round on. If a phone loses its connection it rejoins the same team when it reconnects.
 
 ## Sound
 
