@@ -1,0 +1,19 @@
+{
+  "name": "family-feud",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Family Feud, Kahoot style: players guess the top answers on their phones.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.4"
+  }
+}

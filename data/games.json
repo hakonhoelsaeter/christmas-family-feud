@@ -1,0 +1,225 @@
+[
+  {
+    "id": "eksempelspill",
+    "title": "Eksempelspill",
+    "questions": [
+      {
+        "text": "Nevn noe folk gjør rett etter at de har våknet",
+        "timeLimit": 30,
+        "answers": [
+          {
+            "text": "Sjekker mobilen",
+            "points": 32,
+            "aliases": [
+              "mobil",
+              "telefon",
+              "sjekke mobilen",
+              "scrolle"
+            ]
+          },
+          {
+            "text": "Går på do",
+            "points": 21,
+            "aliases": [
+              "do",
+              "toalett",
+              "tisse",
+              "bad"
+            ]
+          },
+          {
+            "text": "Pusser tennene",
+            "points": 14,
+            "aliases": [
+              "tenner",
+              "tannpuss",
+              "pusse tenner"
+            ]
+          },
+          {
+            "text": "Drikker kaffe",
+            "points": 11,
+            "aliases": [
+              "kaffe"
+            ]
+          },
+          {
+            "text": "Dusjer",
+            "points": 8,
+            "aliases": [
+              "dusj"
+            ]
+          },
+          {
+            "text": "Slumrer",
+            "points": 6,
+            "aliases": [
+              "snooze",
+              "slumre",
+              "vekkerklokka"
+            ]
+          },
+          {
+            "text": "Strekker seg",
+            "points": 4,
+            "aliases": [
+              "strekke",
+              "tøye"
+            ]
+          },
+          {
+            "text": "Spiser frokost",
+            "points": 3,
+            "aliases": [
+              "frokost",
+              "spise"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Nevn et dyr du finner på en gård",
+        "timeLimit": 30,
+        "answers": [
+          {
+            "text": "Ku",
+            "points": 30,
+            "aliases": [
+              "kyr",
+              "kuer",
+              "kalv",
+              "storfe"
+            ]
+          },
+          {
+            "text": "Gris",
+            "points": 22,
+            "aliases": [
+              "griser",
+              "svin"
+            ]
+          },
+          {
+            "text": "Hest",
+            "points": 15,
+            "aliases": [
+              "hester",
+              "ponni"
+            ]
+          },
+          {
+            "text": "Høne",
+            "points": 12,
+            "aliases": [
+              "høner",
+              "kylling",
+              "hane"
+            ]
+          },
+          {
+            "text": "Sau",
+            "points": 9,
+            "aliases": [
+              "sauer",
+              "lam"
+            ]
+          },
+          {
+            "text": "Geit",
+            "points": 6,
+            "aliases": [
+              "geiter",
+              "bukk"
+            ]
+          },
+          {
+            "text": "Hund",
+            "points": 4,
+            "aliases": [
+              "gårdshund"
+            ]
+          },
+          {
+            "text": "Katt",
+            "points": 2,
+            "aliases": [
+              "låvekatt",
+              "pus"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Nevn noe du tar med på stranda",
+        "timeLimit": 30,
+        "answers": [
+          {
+            "text": "Solkrem",
+            "points": 29,
+            "aliases": [
+              "solfaktor",
+              "solkrem",
+              "solbeskyttelse"
+            ]
+          },
+          {
+            "text": "Håndkle",
+            "points": 23,
+            "aliases": [
+              "badehåndkle"
+            ]
+          },
+          {
+            "text": "Solbriller",
+            "points": 15,
+            "aliases": [
+              "briller"
+            ]
+          },
+          {
+            "text": "Badetøy",
+            "points": 11,
+            "aliases": [
+              "bikini",
+              "badebukse",
+              "badedrakt"
+            ]
+          },
+          {
+            "text": "Parasoll",
+            "points": 9,
+            "aliases": [
+              "paraply"
+            ]
+          },
+          {
+            "text": "Kjølebag",
+            "points": 6,
+            "aliases": [
+              "kjøleboks",
+              "drikke",
+              "brus"
+            ]
+          },
+          {
+            "text": "Bok",
+            "points": 4,
+            "aliases": [
+              "roman",
+              "blad"
+            ]
+          },
+          {
+            "text": "Ball",
+            "points": 3,
+            "aliases": [
+              "badeball",
+              "volleyball",
+              "frisbee"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
