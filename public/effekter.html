@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061a12">
+  <title>Feud! – Svaranimasjoner</title>
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .fx-preview { max-width: 1100px; margin: 0 auto; padding: 2rem 16px; display: grid; gap: 1.5rem; }
+    .fx-preview .board { --rows: 1; max-width: 520px; margin: 0 auto; }
+    .fx-list { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+  </style>
+</head>
+<body class="host">
+  <main id="app" class="fx-preview">
+    <h1 class="logo small">Svaranimasjoner</h1>
+    <p class="muted">Klikk et svar for å se og høre animasjonen det får når det avsløres på storskjermen.</p>
+    <div class="board">
+      <div class="tile flipped" data-tile="0">
+        <div class="tile-inner">
+          <div class="tile-front"></div>
+          <div class="tile-back"><span class="ans" id="ans">Velg et svar</span><span class="pts">?</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="fx-list" id="list"></div>
+    <h2>Lyder</h2>
+    <div class="fx-list" id="sounds"></div>
+    <h2>Finale</h2>
+    <div class="fx-list"><button class="btn primary" id="finale">🎆 Fyrverkeri + slede</button></div>
+  </main>
+  <script type="module">
+    import { effectNames, fireworks, playAnswer, sleigh } from '/effects.js';
+    import { SOUND_NAMES, sfx } from '/sound.js';
+    const list = document.getElementById('list');
+    const tile = document.querySelector('.tile');
+    for (const name of [...effectNames(), 'Et ukjent svar']) {
+      const b = document.createElement('button');
+      b.className = 'btn';
+      b.textContent = name;
+      b.onclick = () => {
+        document.getElementById('ans').textContent = name;
+        tile.classList.remove('celebrate');
+        void tile.offsetWidth;
+        playAnswer(name, tile);
+      };
+      list.append(b);
+    }
+    const sounds = document.getElementById('sounds');
+    for (const name of SOUND_NAMES) {
+      const b = document.createElement('button');
+      b.className = 'btn ghost';
+      b.textContent = name;
+      b.onclick = () => sfx(name);
+      sounds.append(b);
+    }
+    document.getElementById('finale').onclick = () => {
+      fireworks({ duration: 8000, rate: 350, onBurst: () => Math.random() < 0.7 && sfx('firework') });
+      sleigh();
+      sfx('fanfare');
+      setTimeout(() => sfx('jingleBells'), 2000);
+    };
+  </script>
+</body>
+</html>

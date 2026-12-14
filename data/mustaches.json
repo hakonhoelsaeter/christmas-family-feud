@@ -1,0 +1,49 @@
+[
+  {
+    "picture": "Simon Jensen",
+    "name": "Simon Jensen",
+    "wrong": [
+      "Magnus Stavland",
+      "Frithjof Fredriksen",
+      "Frikk Andersen"
+    ]
+  },
+  {
+    "picture": "Heiken",
+    "name": "Håkon Hoelsæter",
+    "wrong": [
+      "Jesper Steinsrud",
+      "Marius Holten",
+      "Hans Kristian Henriksen"
+    ]
+  },
+  {
+    "picture": "Robin",
+    "name": "Robin Lund Sadun",
+    "wrong": [
+      "Jonas Korkosh",
+      "Eirik Andersen",
+      "Sindre Eidskrem"
+    ]
+  },
+  {
+    "picture": "Shervin",
+    "name": "Shervin Fashkami",
+    "wrong": [
+      "Andreas Heim",
+      "Khuong Huynh",
+      "Frimann Bergvik Garmann"
+    ]
+  },
+  {
+    "picture": "Magnus Ouren",
+    "name": "Magnus Ouren",
+    "wrong": [
+      "Magnus Strømseng",
+      "Magnus Giverin",
+      "Anette Magnussen",
+      "Magnus Stavland",
+      "Lars Magnus Øksnes"
+    ]
+  }
+]

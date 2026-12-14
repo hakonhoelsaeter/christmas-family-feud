@@ -221,5 +221,362 @@
         ]
       }
     ]
+  },
+  {
+    "id": "julekveld",
+    "title": "Julekveld topp 10",
+    "questions": [
+      {
+        "text": "Hva er den beste julebrusen? (velg én)",
+        "timeLimit": 30,
+        "answers": [
+          {
+            "text": "Brun julebrus",
+            "points": 71,
+            "aliases": [
+              "brun",
+              "brunbrus"
+            ]
+          },
+          {
+            "text": "Rød julebrus",
+            "points": 29,
+            "aliases": [
+              "rød",
+              "rødbrus"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Hva er den beste julefilmen?",
+        "timeLimit": 30,
+        "answers": [
+          {
+            "text": "The Holiday",
+            "points": 23,
+            "aliases": [
+              "holiday"
+            ]
+          },
+          {
+            "text": "Hjemme alene / Home Alone",
+            "points": 21,
+            "aliases": [
+              "Hjemme alene",
+              "Home Alone"
+            ]
+          },
+          {
+            "text": "Love Actually",
+            "points": 15,
+            "aliases": []
+          },
+          {
+            "text": "Die Hard",
+            "points": 12,
+            "aliases": []
+          },
+          {
+            "text": "Harry Potter",
+            "points": 11,
+            "aliases": [
+              "harry"
+            ]
+          },
+          {
+            "text": "Klaus",
+            "points": 8,
+            "aliases": []
+          },
+          {
+            "text": "Tre nøtter til Askepott",
+            "points": 6,
+            "aliases": [
+              "tre nøtter",
+              "askepott"
+            ]
+          },
+          {
+            "text": "Flåklypa Grand Prix",
+            "points": 4,
+            "aliases": [
+              "flåklypa"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Hva er den beste julegaven å gi mor?",
+        "timeLimit": 30,
+        "answers": [
+          {
+            "text": "En opplevelse (sammen)",
+            "points": 28,
+            "aliases": [
+              "En opplevelse",
+              "opplevelse",
+              "opplevelser"
+            ]
+          },
+          {
+            "text": "Snille barn",
+            "points": 20,
+            "aliases": [
+              "barn",
+              "snill"
+            ]
+          },
+          {
+            "text": "Noe hjemmelaget / håndlaget",
+            "points": 13,
+            "aliases": [
+              "Noe hjemmelaget",
+              "håndlaget",
+              "hjemmelaget",
+              "hjemmelagd",
+              "håndlagd",
+              "hjemmelaga"
+            ]
+          },
+          {
+            "text": "Spa / hudpleie / velvære",
+            "points": 10,
+            "aliases": [
+              "Spa",
+              "hudpleie",
+              "velvære"
+            ]
+          },
+          {
+            "text": "Klær / sokker / tøfler",
+            "points": 8,
+            "aliases": [
+              "Klær",
+              "sokker",
+              "tøfler",
+              "klær"
+            ]
+          },
+          {
+            "text": "Hjemmestrikket",
+            "points": 8,
+            "aliases": [
+              "strikket",
+              "strikk",
+              "hjemmestrikka"
+            ]
+          },
+          {
+            "text": "Det hun ønsker seg",
+            "points": 7,
+            "aliases": [
+              "det hun ønsker",
+              "ønskeliste",
+              "ønske"
+            ]
+          },
+          {
+            "text": "En god bok",
+            "points": 7,
+            "aliases": [
+              "bok",
+              "bøker"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Hva spiser du på julaften?",
+        "timeLimit": 30,
+        "answers": [
+          {
+            "text": "Ribbe",
+            "points": 46,
+            "aliases": []
+          },
+          {
+            "text": "Pinnekjøtt",
+            "points": 39,
+            "aliases": [
+              "pinnekjøt"
+            ]
+          },
+          {
+            "text": "Vegetar (nøttestek, vegisterkaker o.l.)",
+            "points": 5,
+            "aliases": [
+              "Vegetar",
+              "vegetarisk",
+              "vegansk",
+              "nøttestek",
+              "vegisterkaker"
+            ]
+          },
+          {
+            "text": "Medisterkaker",
+            "points": 3,
+            "aliases": [
+              "medister",
+              "medisterkake"
+            ]
+          },
+          {
+            "text": "Kalkun",
+            "points": 2,
+            "aliases": []
+          },
+          {
+            "text": "Julepølse",
+            "points": 2,
+            "aliases": [
+              "pølse"
+            ]
+          },
+          {
+            "text": "Torsk / fisk",
+            "points": 2,
+            "aliases": [
+              "Torsk",
+              "fisk"
+            ]
+          },
+          {
+            "text": "Svensk julebord / julskinka",
+            "points": 1,
+            "aliases": [
+              "Svensk julebord",
+              "julskinka",
+              "julskinke",
+              "skinke"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Hvilket av de 7 slag er det beste?",
+        "timeLimit": 30,
+        "answers": [
+          {
+            "text": "Smultringer",
+            "points": 34,
+            "aliases": [
+              "smultring"
+            ]
+          },
+          {
+            "text": "Krumkaker",
+            "points": 22,
+            "aliases": [
+              "krumkake"
+            ]
+          },
+          {
+            "text": "Sirupsnipper",
+            "points": 16,
+            "aliases": [
+              "sirupsnippe"
+            ]
+          },
+          {
+            "text": "Berlinerkranser",
+            "points": 13,
+            "aliases": [
+              "berlinerkrans"
+            ]
+          },
+          {
+            "text": "Sandkaker",
+            "points": 9,
+            "aliases": [
+              "sandkake"
+            ]
+          },
+          {
+            "text": "Goro",
+            "points": 3,
+            "aliases": []
+          },
+          {
+            "text": "Fattigman",
+            "points": 2,
+            "aliases": [
+              "fattigmann"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Når er det innafor å begynne å pynte til jul?",
+        "timeLimit": 30,
+        "answers": [
+          {
+            "text": "1. desember",
+            "points": 42,
+            "aliases": [
+              "første desember"
+            ]
+          },
+          {
+            "text": "1. søndag i advent",
+            "points": 19,
+            "aliases": [
+              "første søndag i advent",
+              "første advent",
+              "advent"
+            ]
+          },
+          {
+            "text": "Slutten av november",
+            "points": 10,
+            "aliases": [
+              "sent i november"
+            ]
+          },
+          {
+            "text": "Etter Halloween / 1. november",
+            "points": 8,
+            "aliases": [
+              "Etter Halloween",
+              "1. november",
+              "halloween",
+              "første november"
+            ]
+          },
+          {
+            "text": "Midten av november",
+            "points": 6,
+            "aliases": [
+              "midt i november"
+            ]
+          },
+          {
+            "text": "Lille julaften (23. des)",
+            "points": 5,
+            "aliases": [
+              "Lille julaften",
+              "lillejulaften",
+              "23. desember"
+            ]
+          },
+          {
+            "text": "Desember (generelt)",
+            "points": 4,
+            "aliases": [
+              "Desember",
+              "desember"
+            ]
+          },
+          {
+            "text": "November (generelt)",
+            "points": 4,
+            "aliases": [
+              "November",
+              "november"
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]

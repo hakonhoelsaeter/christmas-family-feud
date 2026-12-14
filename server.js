@@ -5,12 +5,15 @@ import path from 'node:path';
 import express from 'express';
 import QRCode from 'qrcode';
 import { Server } from 'socket.io';
+import { MUSTACHE_DIR } from './lib/mustache.js';
 import { Session } from './lib/session.js';
 import * as store from './lib/store.js';
 
 const PORT = Number(process.env.PORT) || 3000;
 const PUBLIC_URL = (process.env.PUBLIC_URL || `http://${lanAddress()}:${PORT}`).replace(/\/$/, '');
 const SESSION_TTL_MS = 3 * 60 * 60 * 1000;
+// Changes on every restart, so open pages can tell they're running old code.
+const BOOT_ID = crypto.randomUUID();
 
 function lanAddress() {
   for (const list of Object.values(os.networkInterfaces())) {
@@ -24,6 +27,7 @@ function lanAddress() {
 const app = express();
 app.use(express.json({ limit: '1mb' }));
 app.use(express.static(path.join(import.meta.dirname, 'public'), { extensions: ['html'] }));
+app.use('/mustaches', express.static(MUSTACHE_DIR));
 
 app.get('/api/games', async (req, res) => res.json(await store.listGames()));
 
@@ -77,6 +81,8 @@ setInterval(() => {
 }, 10 * 60 * 1000).unref();
 
 io.on('connection', (socket) => {
+  socket.emit('server:hello', { bootId: BOOT_ID });
+
   // Every event replies through its ack with either a result or { error }.
   const on = (event, handler) =>
     socket.on(event, async (payload, ack) => {
@@ -132,6 +138,10 @@ io.on('connection', (socket) => {
     hosted().next();
   });
 
+  on('host:skip', () => {
+    hosted().skipQuestion();
+  });
+
   on('host:kick', ({ playerId }) => {
     hosted().removePlayer(playerId);
     io.to(`player:${playerId}`).emit('player:kicked');
@@ -158,6 +168,13 @@ io.on('connection', (socket) => {
     const s = ref && sessions.get(ref.pin);
     if (!s) throw new Error('Du er ikke med i et spill');
     return s.guess(ref.id, String(text ?? '').slice(0, 60));
+  });
+
+  on('player:choose', ({ index }) => {
+    const ref = socket.data.player;
+    const s = ref && sessions.get(ref.pin);
+    if (!s) throw new Error('Du er ikke med i et spill');
+    return s.choose(ref.id, Number(index));
   });
 
   socket.on('disconnect', leavePlayer);
