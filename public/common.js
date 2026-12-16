@@ -85,8 +85,9 @@ export function board(answers, className = 'board', { holdNew = false, showBy = 
 // Round 1, then the bonus rounds: "Bonusrunde", "Bonus-bonusrunde", …
 export const roundName = (round) => (round === 1 ? 'Runde 1' : `${'Bonus-'.repeat(round - 2)}${round === 2 ? 'B' : 'b'}onusrunde`);
 
-// "Runde 1", "Bonusrunde · ×2", "Bonus-bonusrunde · ×4"
-export const roundLabel = (r) => (r.round === 1 ? 'Runde 1' : `${roundName(r.round)} · ×${r.multiplier}`);
+// "Runde 3", "Bonusrunde · ×2", "Bonus-bonusrunde · ×4". One runde is one
+// question, so the main round is numbered by the question (qIndex is 0-based).
+export const roundLabel = (r, qIndex) => (r.round === 1 ? `Runde ${qIndex + 1}` : `${roundName(r.round)} · ×${r.multiplier}`);
 
 export const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 

@@ -435,7 +435,7 @@ const screens = {
 const pills = (s) => {
   const q = s.question;
   return `<span class="pill">Spørsmål ${s.qIndex + 1} / ${s.total}</span>
-    <span class="pill${q.multiplier > 1 ? ' hot' : ''}">${roundLabel(q)}</span>`;
+    <span class="pill${q.multiplier > 1 ? ' hot' : ''}">${roundLabel(q, s.qIndex)}</span>`;
 };
 
 // What each team answered this round: one coloured card per team. Shown

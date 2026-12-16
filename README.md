@@ -23,27 +23,19 @@ Open http://localhost:3000 on the big screen. Players join on their phones via t
 
 If phones can't reach your machine directly (guest Wi‑Fi that isolates devices, players on mobile data, or a remote game), expose the server through a tunnel and point `PUBLIC_URL` at it, so the lobby shows the tunnel address and QR code.
 
-1. Start a tunnel to port 3000 – for example with [Cloudflare's quick tunnels](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/do-more-with-tunnels/trycloudflare/) (no account needed; `brew install cloudflared`):
+With [cloudflared](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/do-more-with-tunnels/trycloudflare/) installed (no account needed; `brew install cloudflared`), one command does it all:
 
-   ```sh
-   cloudflared tunnel --url http://localhost:3000
-   ```
+```sh
+npm run tunnel
+```
 
-   It prints an address like `https://random-words.trycloudflare.com`. Keep it running.
+It starts a Cloudflare quick tunnel to port 3000, waits for its address and starts the game with that address as `PUBLIC_URL`. Run the big screen from http://localhost:3000 as usual; players scan the QR code or open the `https://….trycloudflare.com/play` address printed in the terminal. Ctrl+C stops both the game and the tunnel.
 
-2. In another terminal, start the game with that address:
-
-   ```sh
-   PUBLIC_URL=https://random-words.trycloudflare.com npm start
-   ```
-
-3. Run the big screen from http://localhost:3000 as usual. Players scan the QR code or open `https://random-words.trycloudflare.com/play`.
-
-ngrok works the same way: `ngrok http 3000`, then use its `https://…ngrok-free.app` address as `PUBLIC_URL`.
+To use another tunnel, start it yourself and pass its address, e.g. with ngrok: `ngrok http 3000`, then `PUBLIC_URL=https://….ngrok-free.app npm start`.
 
 Good to know:
 
-- A quick tunnel gets a **new address every time** it starts, so start the tunnel first, then (re)start the server with the new `PUBLIC_URL`. Changing `PUBLIC_URL` needs a server restart, which ends any game in progress.
+- A quick tunnel gets a **new address every time** it starts, so restarting `npm run tunnel` gives players a new QR code, and ends any game in progress.
 - **Anyone with the address can reach the whole app, including `/admin`, where games can be edited and deleted** – there's no login. Share the address only with players, and stop the tunnel (Ctrl+C) when the party's over.
 - The live game uses WebSockets (Socket.IO), which both Cloudflare and ngrok tunnels pass through. Expect a little extra delay compared to the local network.
 - Phones connect over WebSocket only (no HTTP-polling fallback), so a network that blocks WebSockets can't join. A Cloudflare quick tunnel handled 100 players fine in a load test, but connections start failing around 200 (its limit is 200 concurrent requests).

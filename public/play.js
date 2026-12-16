@@ -108,7 +108,7 @@ const screens = {
       <div class="play">
         <header class="play-top">
           <span class="pill">${s.qIndex + 1} / ${s.total}</span>
-          <span class="pill${r.multiplier > 1 ? ' hot' : ''}">${roundLabel(r)}</span>
+          <span class="pill${r.multiplier > 1 ? ' hot' : ''}">${roundLabel(r, s.qIndex)}</span>
           <span class="pill" data-score></span>
           <span class="timer small" data-timer></span>
         </header>

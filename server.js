@@ -26,6 +26,13 @@ function lanAddress() {
 
 const app = express();
 app.use(express.json({ limit: '1mb' }));
+// "/host/" → "/host" (browsers sometimes add the slash; pages are files, not folders).
+app.use((req, res, next) => {
+  if (req.method !== 'GET' || req.path === '/' || !req.path.endsWith('/')) return next();
+  const query = req.url.slice(req.path.length);
+  // Leading slashes collapsed too, so "//evil.com/" can't redirect off-site.
+  res.redirect(301, `/${req.path.replace(/^\/+|\/+$/g, '')}${query}`);
+});
 app.use(express.static(path.join(import.meta.dirname, 'public'), { extensions: ['html'] }));
 app.use('/mustaches', express.static(MUSTACHE_DIR));
 
