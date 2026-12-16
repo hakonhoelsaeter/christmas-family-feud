@@ -2,7 +2,7 @@ Spørsmål,Svar,Antall,Godta også
 Hva er den beste julebrusen? (velg én),Brun julebrus,197,"brun, brunbrus"
 Hva er den beste julebrusen? (velg én),Rød julebrus,79,"rød, rødbrus"
 Hva er den beste julefilmen?,The Holiday,48,holiday
-Hva er den beste julefilmen?,Hjemme alene / Home Alone,45,
+Hva er den beste julefilmen?,Hjemme alene / Home Alone,45,"Hjemme Alene 2, Home Alone 2"
 Hva er den beste julefilmen?,Love Actually,33,
 Hva er den beste julefilmen?,Die Hard,25,
 Hva er den beste julefilmen?,Harry Potter,23,harry
@@ -13,14 +13,14 @@ Hva er den beste julefilmen?,"Hjelp, det er juleferie!",7,"juleferie, christmas 
 Hva er den beste julefilmen?,Elf,5,
 Hva er den beste julefilmen?,A Christmas Carol (inkl. Disney-versjoner),5,"christmas carol, scrooge, en julefortelling"
 Hva er den beste julefilmen?,Polarekspressen,5,polar express
-Hva er den beste julegaven å gi mor?,En opplevelse (sammen),46,"opplevelse, opplevelser"
-Hva er den beste julegaven å gi mor?,Snille barn,34,"barn, snill"
-Hva er den beste julegaven å gi mor?,Noe hjemmelaget / håndlaget,21,"hjemmelaget, hjemmelagd, håndlagd, hjemmelaga"
-Hva er den beste julegaven å gi mor?,Spa / hudpleie / velvære,17,
+Hva er den beste julegaven å gi mor?,En opplevelse (sammen),46,"opplevelse, opplevelse sammen, opplevelser"
+Hva er den beste julegaven å gi mor?,Snille barn,34,"snille unger, lydige barn, lydige unger"
+Hva er den beste julegaven å gi mor?,Noe hjemmelaget / håndlaget,21,"noe håndlaget, hjemmelaget, hjemmelagd, håndlagd, hjemmelaga"
+Hva er den beste julegaven å gi mor?,Spa / hudpleie / velvære,17,hudkrem
 Hva er den beste julegaven å gi mor?,Klær / sokker / tøfler,14,klær
 Hva er den beste julegaven å gi mor?,Hjemmestrikket,13,"strikket, strikk, hjemmestrikka"
 Hva er den beste julegaven å gi mor?,Det hun ønsker seg,11,"det hun ønsker, ønskeliste, ønske"
-Hva er den beste julegaven å gi mor?,En god bok,11,"bok, bøker"
+Hva er den beste julegaven å gi mor?,En god bok,11,"bok, bøker, magasin, blad"
 Hva er den beste julegaven å gi mor?,Kjærlighet / en klem,9,klem
 Hva er den beste julegaven å gi mor?,Tid sammen / kvalitetstid,9,tid
 Hva spiser du på julaften?,Ribbe,130,
@@ -29,8 +29,8 @@ Hva spiser du på julaften?,"Vegetar (nøttestek, vegisterkaker o.l.)",13,"veget
 Hva spiser du på julaften?,Medisterkaker,9,"medister, medisterkake"
 Hva spiser du på julaften?,Kalkun,6,
 Hva spiser du på julaften?,Julepølse,5,pølse
-Hva spiser du på julaften?,Torsk / fisk,5,
-Hva spiser du på julaften?,Svensk julebord / julskinka,4,"julskinke, skinke"
+Hva spiser du på julaften?,Torsk / fisk,5,lutefisk
+Hva spiser du på julaften?,Svensk julebord / julskinka,4,"julskinke, skinke, juleskinke"
 Hva spiser du på julaften?,Reinsdyr,4,"rein, reinsdyrstek"
 Hva spiser du på julaften?,Ryper,2,rype
 Hva spiser du på julaften?,Elg / hjort,2,elgstek
@@ -45,10 +45,10 @@ Hvilket av de 7 slag er det beste?,Sandkaker,31,sandkake
 Hvilket av de 7 slag er det beste?,Goro,9,
 Hvilket av de 7 slag er det beste?,Fattigman,7,fattigmann
 Når er det innafor å begynne å pynte til jul?,1. desember,104,første desember
-Når er det innafor å begynne å pynte til jul?,1. søndag i advent,48,"første søndag i advent, første advent, advent"
+Når er det innafor å begynne å pynte til jul?,1. søndag i advent,48,"første søndag i advent, første advent, advent, etter første søndag i advent, etter 1. søndag i advent"
 Når er det innafor å begynne å pynte til jul?,Slutten av november,26,sent i november
 Når er det innafor å begynne å pynte til jul?,Etter Halloween / 1. november,21,"halloween, første november"
-Når er det innafor å begynne å pynte til jul?,Midten av november,16,midt i november
+Når er det innafor å begynne å pynte til jul?,Midten av november,16,"midt i november, 15. november, 15. nov"
 Når er det innafor å begynne å pynte til jul?,Lille julaften (23. des),12,"lillejulaften, 23. desember"
 Når er det innafor å begynne å pynte til jul?,Desember (generelt),11,desember
 Når er det innafor å begynne å pynte til jul?,November (generelt),10,november

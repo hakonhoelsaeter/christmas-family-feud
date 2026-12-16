@@ -264,7 +264,9 @@
             "points": 21,
             "aliases": [
               "Hjemme alene",
-              "Home Alone"
+              "Home Alone",
+              "Hjemme Alene 2",
+              "Home Alone 2"
             ]
           },
           {
@@ -316,6 +318,7 @@
             "aliases": [
               "En opplevelse",
               "opplevelse",
+              "opplevelse sammen",
               "opplevelser"
             ]
           },
@@ -323,8 +326,9 @@
             "text": "Snille barn",
             "points": 20,
             "aliases": [
-              "barn",
-              "snill"
+              "snille unger",
+              "lydige barn",
+              "lydige unger"
             ]
           },
           {
@@ -333,6 +337,7 @@
             "aliases": [
               "Noe hjemmelaget",
               "håndlaget",
+              "noe håndlaget",
               "hjemmelaget",
               "hjemmelagd",
               "håndlagd",
@@ -345,7 +350,8 @@
             "aliases": [
               "Spa",
               "hudpleie",
-              "velvære"
+              "velvære",
+              "hudkrem"
             ]
           },
           {
@@ -381,7 +387,9 @@
             "points": 7,
             "aliases": [
               "bok",
-              "bøker"
+              "bøker",
+              "magasin",
+              "blad"
             ]
           }
         ]
@@ -438,7 +446,8 @@
             "points": 2,
             "aliases": [
               "Torsk",
-              "fisk"
+              "fisk",
+              "lutefisk"
             ]
           },
           {
@@ -448,7 +457,8 @@
               "Svensk julebord",
               "julskinka",
               "julskinke",
-              "skinke"
+              "skinke",
+              "juleskinke"
             ]
           }
         ]
@@ -523,7 +533,9 @@
             "aliases": [
               "første søndag i advent",
               "første advent",
-              "advent"
+              "advent",
+              "etter første søndag i advent",
+              "etter 1. søndag i advent"
             ]
           },
           {
@@ -547,7 +559,9 @@
             "text": "Midten av november",
             "points": 6,
             "aliases": [
-              "midt i november"
+              "midt i november",
+              "15. november",
+              "15. nov"
             ]
           },
           {
