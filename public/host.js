@@ -523,7 +523,7 @@ function renderControls(s) {
     leaderboard: { question: 'Neste spørsmål', quiz: 'Bonusrunde: Hvem sin bart?', final: 'Resultater' }[s.nextUp],
     quizIntro: 'Start bonusrunden',
     quiz: 'Avslutt runden',
-    quizReveal: s.quiz && s.quiz.index < s.quiz.total - 1 ? 'Neste bart' : 'Poengtavle',
+    quizReveal: s.quiz && s.quiz.index < s.quiz.total - 1 ? 'Neste bart' : 'Resultater',
     final: 'Tilbake til spill',
   };
   const canSkip = (s.phase === 'roundEnd' && !s.question.over) || s.phase === 'quizIntro';
