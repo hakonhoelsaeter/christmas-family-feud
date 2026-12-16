@@ -46,6 +46,7 @@ Good to know:
 - A quick tunnel gets a **new address every time** it starts, so start the tunnel first, then (re)start the server with the new `PUBLIC_URL`. Changing `PUBLIC_URL` needs a server restart, which ends any game in progress.
 - **Anyone with the address can reach the whole app, including `/admin`, where games can be edited and deleted** – there's no login. Share the address only with players, and stop the tunnel (Ctrl+C) when the party's over.
 - The live game uses WebSockets (Socket.IO), which both Cloudflare and ngrok tunnels pass through. Expect a little extra delay compared to the local network.
+- Phones connect over WebSocket only (no HTTP-polling fallback), so a network that blocks WebSockets can't join. A Cloudflare quick tunnel handled 100 players fine in a load test, but connections start failing around 200 (its limit is 200 concurrent requests).
 
 ## Pages
 

@@ -1,7 +1,8 @@
 import { fireworks } from './effects.js';
 import { $, board, confetti, countdown, countUp, esc, FINAL_REVEAL_MS, ordinal, reloadOnRestart, reloadPage, roundLabel, roundName } from './common.js';
 
-const socket = io();
+// WebSocket only: the HTTP-polling fallback floods tunnels when many phones join at once.
+const socket = io({ transports: ['websocket'] });
 reloadOnRestart(socket);
 const app = $('#app');
 const params = new URLSearchParams(location.search);
